@@ -1,6 +1,6 @@
 // Service worker: permite abrir la app sin red. Los datos van por la API y
 // nunca se guardan aquí. Funciona en cualquier subcarpeta (p. ej. /eje/).
-const CACHE = 'eje-v3';
+const CACHE = 'eje-v4';
 const ROOT = new URL(self.registration.scope).pathname; // '/eje/'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([ROOT])).then(() => self.skipWaiting()));
